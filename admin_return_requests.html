@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Return Requests - NCC Bank</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="admin_return_requests.css">
+</head>
+<body>
+<div class="app-shell">
+
+    <div class="topbar">
+        <div class="logo-icon"></div>
+        <div class="right">
+            <span id="adminName">ICT Admin</span>
+            <div class="avatar">&#128100;</div>
+        </div>
+    </div>
+
+    <div class="layout">
+        <div class="sidebar">
+            <a class="nav-item" href="admin_dashboard.html"><span class="ic">&#127968;</span> Dashboard</a>
+            <a class="nav-item" href="manage_assets.php"><span class="ic">&#128421;</span> Manage Assets</a>
+            
+            
+            <a class="nav-item active" href="admin_return_requests.html"><span class="ic">&#8617;</span> Return Requests</a>
+            <a class="nav-item" href="reports.html"><span class="ic">&#128202;</span> Reports</a>
+            <a class="nav-item" href="login.html"><span class="ic">&#8618;</span> Logout</a>
+        </div>
+
+        <div class="main-content">
+            <h2>Return Requests</h2>
+
+            <div class="filter-pills" id="filterPills">
+                <button class="pill active" data-status="">All</button>
+                <button class="pill" data-status="Pending">Pending</button>
+                <button class="pill" data-status="Approved">Approved</button>
+                <button class="pill" data-status="Rejected">Rejected</button>
+            </div>
+
+            <div class="panel">
+                <div class="table-wrap">
+                <table class="data-table" id="requestsTable">
+                    <thead>
+                        <tr>
+                            <th>Request ID</th><th>Branch</th><th>Asset Code</th><th>Asset Name</th>
+                            <th>Reason</th><th>Date</th><th>Status</th><th>Action</th>
+                        </tr>
+                    </thead>
+                    
+                    </tbody>
+                </table>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+</body>
+</html>

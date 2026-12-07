@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Dashboard - Branch Asset Portal | NCC Bank</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="branch_manager_dashboard.css">
+</head>
+<body>
+<div class="app-shell">
+
+    <div class="sidebar">
+        <div class="brand">
+            
+           
+            
+            <div class="welcome">Welcome,</div>
+            
+            <div class="role">Branch Manager</div>
+        </div>
+
+        <nav>
+            <a class="nav-item active" href="branch_manager_dashboard.html"><span class="ic">&#128202;</span> Dashboard</a>
+            <a class="nav-item" href="branch_manager_review_requests.php"><span class="ic">&#128203;</span> Review Requests</a>
+            <a class="nav-item " href="branch_manager_request_history.php"><span class="ic">&#9432;</span> Request History</a>
+            <a class="nav-item" href="login.html"><span class="ic">&#8618;</span> Logout</a>
+        </nav>
+    </div>
+
+    <div class="main">
+        <div class="topbar">
+            <div class="left">
+                <span class="hamburger"></span>
+                <h2>Dashboard</h2>
+            </div>
+            <div class="right">
+                <span class="date"> <span id="todayDate">Date</span></span>
+                
+            </div>
+        </div>
+
+        <div class="content">
+            <div class="welcome-banner">
+                
+                <div>
+                    <h3>Welcome back</h3>
+                    <p>Here's an overview of return requests in your branch</p>
+                </div>
+            </div>
+
+            <div class="stat-grid" id="statGrid">
+                <div class="stat-card">
+                    <div class="top">
+                        
+                        <div class="label">Pending Requests</div>
+                    </div>
+                    <div class="value" id="statPending"></div>
+                    <div class="sub">Awaiting your approval</div>
+                    <a class="view-details" href="branch_manager_request_history.php">View Details </a>
+                </div>
+                <div class="stat-card">
+                    <div class="top">
+                        
+                        <div class="label">Approved Requests</div>
+                    </div>
+                    <div class="value" id="statApproved"></div>
+                    <div class="sub">Approved by you</div>
+                    <a class="view-details" href="#">View Details </a>
+                </div>
+                <div class="stat-card">
+                    <div class="top">
+                        
+                        <div class="label">Rejected Requests</div>
+                    </div>
+                    <div class="value" id="statRejected"></div>
+                    <div class="sub">Rejected by you</div>
+                    <a class="view-details" href="#">View Details </a>
+                </div>
+                <div class="stat-card">
+                    <div class="top">
+                        
+                        <div class="label">Total Requests</div>
+                    </div>
+                    <div class="value" id="statTotal"></div>
+                    <div class="sub">All return requests</div>
+                    <a class="view-details" href="#">View Details </a>
+                </div>
+            </div>
+
+            <div class="panel">
+                <div class="panel-header">
+                    <h3>Recent Return Requests</h3>
+                    <a href="#">View All Requests </a>
+                </div>
+                <table class="req-table" id="recentRequestsTable">
+                    <thead>
+                        <tr>
+                            <th>Request ID</th><th>Asset Code</th><th>Asset Name</th>
+                            <th>Requested By</th><th>Request Date</th><th>Status</th><th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <footer class="foot">
+            2024 NCC Bank PLC. All rights reserved.
+        </footer>
+
+    </div>
+    
+</div>
+
+<script src="branch_manager_dashboard.js"></script>
+
+</body>
+</html>

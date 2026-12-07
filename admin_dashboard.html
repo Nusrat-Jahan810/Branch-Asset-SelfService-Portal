@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>ICT Admin Dashboard - NCC Bank</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="admin_dashboard.css">
+</head>
+<body>
+<div class="app-shell">
+
+    <div class="topbar">
+        <div class="logo-icon"></div>
+        <div class="right">
+            <span id="adminName">ICT Admin</span>
+            <div class="avatar">&#128100;</div>
+        </div>
+    </div>
+
+    <div class="layout">
+        <div class="sidebar">
+            <a class="nav-item active" href="admin_dashboard.html"><span class="nav-icon">&#127968;</span> Dashboard</a>
+            <a class="nav-item " href="manage_assets.php"><span class="nav-icon">&#128203;</span> Manage Assets</a>
+            <!-- <a class="nav-item" href="manage_branches.html"><span class="nav-icon">&#127970;</span> Manage Branches</a> -->
+            <!-- <a class="nav-item" href="manage_users.html"><span class="nav-icon">&#128101;</span> Manage Users</a> -->
+            <a class="nav-item" href="admin_return_requests.php"><span class="nav-icon">&#8617;</span> Return Requests</a>
+            <a class="nav-item" href="reports.php"><span class="nav-icon">&#128202;</span> Reports</a>
+            <a class="nav-item" href="login.html"><span class="nav-icon">&#8594;</span> Logout</a>
+        </div>
+        <div class="main-content">
+            <h1 class="page-title" style="margin-bottom:22px;">ICT Admin Dashboard</h1>
+
+            <div class="stat-grid" id="statGrid">
+                <div class="empty-state"></div>
+            </div>
+
+            <div class="panel">
+                <div class="panel-header-row" style="display:flex;align-items:center;justify-content:space-between;margin-bottom:14px;">
+                    <h3 class="panel-title" style="margin:0;">Return Requests Awaiting ICT Admin Approval</h3>
+                    <a href="admin_return_requests.php"
+   style="color:var(--maroon);font-weight:700;font-size:13.5px;">
+    View All
+</a>
+                </div>
+                <div class="table-wrap">
+                <table class="data-table">
+                    <thead>
+                        <tr><th>Request ID</th><th>Branch</th><th>Asset Code</th><th>Asset Name</th><th>Request Date</th><th>Action</th></tr>
+                    </thead>
+                    <tbody id="pendingBody">
+                        <tr><td colspan="6" class="empty-state"></td></tr>
+                    </tbody>
+                </table>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="admin_dashboard.js"></script>
+</body>
+</html>

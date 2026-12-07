@@ -1,0 +1,118 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', Arial, sans-serif;
+  background: #f4f4f6;
+  display: flex;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 220px;
+  background: #0a27cf;
+  color: #fff;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.sidebar-header {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.sidebar nav ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar nav ul li {
+  margin: 12px 0;
+}
+
+.sidebar nav ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  display: block;
+  padding: 6px 10px;
+  border-radius: 6px;
+}
+
+.sidebar nav ul li a.active {
+  background: #fff;
+  color: #081ddb;
+}
+
+/* Content */
+.content {
+  flex: 1;
+  padding: 30px;
+}
+
+h1 {
+  margin-bottom: 25px;
+  color: #333;
+}
+
+/* Asset Card */
+.asset-card {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  padding: 25px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+  max-width: 650px;
+}
+
+.asset-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.asset-header h2 {
+  color: #0828dd;
+  margin: 0;
+}
+
+.status {
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.status.active {
+  background: #e6f7e6;
+  color: #2e7d32;
+}
+
+.asset-info p {
+  margin: 10px 0;
+  font-size: 14px;
+  color: #444;
+}
+
+.asset-info strong {
+  color: #000;
+}
+
+/* Return Button */
+.btn-return {
+  margin-top: 20px;
+  background: #0817e7;
+  color: #fff;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.2s;
+}
+
+.btn-return:hover {
+  background: #0529c9;
+}
+
+

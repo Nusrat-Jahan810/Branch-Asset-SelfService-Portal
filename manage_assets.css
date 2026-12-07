@@ -1,0 +1,3 @@
+/* Internship manage_assets.css
+   Page-specific tweaks for the Manage Assets page (loaded after admin_dashboard.css) */
+.page-header-row .btn-maroon{ white-space:nowrap; }

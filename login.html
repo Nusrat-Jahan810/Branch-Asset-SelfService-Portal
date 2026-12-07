@@ -1,0 +1,320 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <title>Login | NCC Bank - Branch Asset Self-Service Portal</title>
+
+    <link rel="stylesheet" href="login.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+        rel="stylesheet"
+    >
+</head>
+
+<body>
+
+<div class="login-page">
+
+    <!-- LEFT BRAND PANEL -->
+
+    <div class="brand-panel">
+
+        <div class="brand-panel-inner">
+
+            <div class="logo-row">
+
+                <img
+                    src="logo.png"
+                    alt="NCC Bank Logo"
+                    class="brand-logo-img"
+                >
+
+                <div class="logo-text">
+
+                    <h1>NCC Bank</h1>
+
+                    <small>
+                        With You. Always.
+                    </small>
+
+                </div>
+
+            </div>
+
+
+            <div class="shield-wrap">
+
+                <div class="shield-icon">
+                    <i class="lock-icon">&#128274;</i>
+                </div>
+
+            </div>
+
+
+            <h2 class="portal-title">
+                Branch Asset<br>
+                Self-Service Portal
+            </h2>
+
+            <p class="portal-subtitle">
+                Secure Access to Branch Assets
+            </p>
+
+        </div>
+
+        <div class="wave"></div>
+
+    </div>
+
+
+    <!-- RIGHT LOGIN PANEL -->
+
+    <div class="form-panel">
+
+        <div class="login-card">
+
+            <h3 class="login-heading">
+                Login to Your Account
+            </h3>
+
+
+            <!-- Error Message -->
+
+            <div
+                class="error-msg"
+                id="errorMsg"
+                style="display:none;"
+            >
+                Invalid username or password.
+            </div>
+
+
+            <!-- LOGIN FORM -->
+
+            <form
+                id="loginForm"
+                action="login.php"
+                method="POST"
+            >
+
+                <!-- USER TYPE -->
+
+                <label class="field-label">
+                    User Type
+                </label>
+
+
+                <div class="user-type-toggle">
+
+
+                    <!-- Branch Manager -->
+
+                    <input
+                        type="radio"
+                        name="user_type"
+                        id="type_branch"
+                        value="Branch Manager"
+                        checked
+                    >
+
+                    <label
+                        for="type_branch"
+                        class="user-type-option"
+                    >
+
+                        <span class="ut-icon"></span>
+
+                        <strong>
+                            Branch Manager
+                        </strong>
+
+                        <small>
+                            Access branch asset information
+                        </small>
+
+                    </label>
+
+
+                    <!-- ICT Admin -->
+
+                    <input
+                        type="radio"
+                        name="user_type"
+                        id="type_admin"
+                        value="ICT Admin"
+                    >
+
+                    <label
+                        for="type_admin"
+                        class="user-type-option"
+                    >
+
+                        <span class="ut-icon"></span>
+
+                        <strong>
+                            ICT Admin
+                        </strong>
+
+                        <small>
+                            Access all branches and manage assets
+                        </small>
+
+                    </label>
+
+
+                    <!-- LAN Manager -->
+
+                    <input
+                        type="radio"
+                        name="user_type"
+                        id="type_lan"
+                        value="LAN Manager"
+                    >
+
+                    <label
+                        for="type_lan"
+                        class="user-type-option"
+                    >
+
+                        <span class="ut-icon"></span>
+
+                        <strong>
+                            LAN Manager
+                        </strong>
+
+                        <small>
+                            Access branch asset information
+                        </small>
+
+                    </label>
+
+
+                    <!-- Division Head -->
+
+                    <input
+                        type="radio"
+                        name="user_type"
+                        id="type_division"
+                        value="Division Head"
+                    >
+
+                    <label
+                        for="type_division"
+                        class="user-type-option"
+                    >
+
+                        <span class="ut-icon"></span>
+
+                        <strong>
+                            Division Head
+                        </strong>
+
+                        <small>
+                            Access branch asset information
+                        </small>
+
+                    </label>
+
+                </div>
+
+
+                <!-- USERNAME -->
+
+                <label
+                    class="field-label"
+                    for="username"
+                >
+                    Username
+                </label>
+
+
+                <div class="input-with-icon">
+
+                    <span class="input-icon"></span>
+
+                    <input
+                        type="text"
+                        id="username"
+                        name="username"
+                        placeholder="Username"
+                        autocomplete="username"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- PASSWORD -->
+
+                <label
+                    class="field-label"
+                    for="password"
+                >
+                    Password
+                </label>
+
+
+                <div class="input-with-icon">
+
+                    <span class="input-icon"></span>
+
+                    <input
+                        type="password"
+                        id="password"
+                        name="password"
+                        placeholder="Password"
+                        autocomplete="current-password"
+                        required
+                    >
+
+                    <span
+                        class="toggle-password"
+                        id="togglePassword"
+                    ></span>
+
+                </div>
+
+
+                <!-- LOGIN BUTTON -->
+
+                <button
+                    type="submit"
+                    class="btn-login"
+                >
+
+                    <span class="btn-icon"></span>
+
+                    LOGIN
+
+                </button>
+
+            </form>
+
+
+            <p class="footer-tags">
+                Secure • Trusted • Reliable
+            </p>
+
+        </div>
+
+
+        <p class="copyright">
+            © 2024 NCC Bank PLC. All rights reserved.
+        </p>
+
+    </div>
+
+</div>
+
+
+<script src="login.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Branch Dashboard</title>
+  <link rel="stylesheet" href="branch_dashboard.css">
+  
+</head>
+<body>
+ <!-- Sidebar -->
+  <div class="sidebar">
+    <a class="nav-item active" href="branch_dashboard.html">
+        <span class="nav-icon">&#127968;</span> Dashboard
+    </a>
+    <a class="nav-item" href="my_assets.html">
+        <span class="nav-icon">&#128421;</span> My Assets
+    </a>
+    <a class="nav-item" href="branch_return_request.html">
+        <span class="nav-icon">&#8617;</span> Return Request
+    </a>
+    <a class="nav-item" href="branch_request_history.html">
+        <span class="nav-icon">&#128336;</span> Request History
+    </a>
+    <a class="nav-item" href="login.html">
+        <span class="ic">&#8618;</span> Logout
+    </a>
+</div>
+
+
+  <!-- Main Content -->
+  <main class="content">
+    <h1>Branch Dashboard</h1>
+
+<div class="branch-select-row">
+    <label for="branchSelect"><strong>Select Branch:</strong></label>
+    <select id="branchSelect">
+        <option value="all">All Branches</option>
+        <option value="BR-001">Rajshahi Branch</option>
+        <option value="BR-002">Dhaka Branch</option>
+        <option value="BR-003">Bogura Branch</option>
+        <option value="BR-004">Chattogram Branch</option>
+        <option value="BR-005">Cumilla Branch</option>
+        <option value="BR-006">Khulna Branch</option>
+    </select>
+</div>
+
+
+    <!-- Summary Cards -->
+    <div class="cards">
+      <div class="card">Total Assets<br><span></span></div>
+      <div class="card">Computers<br><span></span></div>
+      <div class="card">Printers<br><span></span></div>
+      <div class="card">UPS<br><span></span></div>
+      <div class="card">Network Devices<br><span></span></div>
+      <div class="card">Returned Assets<br><span></span></div>
+    </div>
+
+    <!-- Recent Asset Updates -->
+    <h3>Recent Asset Updates</h3>
+    <table>
+      <thead>
+        <tr>
+          <th>Asset Code</th>
+          <th>Asset Name</th>
+          <th>Category</th>
+          <th>Status</th>
+          <th>Last Updated</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+      
+          
+        
+        
+      </tbody>
+    </table>
+  </main>
+</body>
+</html>
+
+

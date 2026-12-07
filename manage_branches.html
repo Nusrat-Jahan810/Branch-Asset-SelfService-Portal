@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Manage Branches - NCC Bank</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="admin_dashboard.css">
+</head>
+<body>
+<div class="app-shell">
+
+    <div class="topbar">
+        <div class="logo-icon"></div>
+        <div class="right">
+            <span id="adminName">ICT Admin</span>
+            <div class="avatar">&#128100;</div>
+        </div>
+    </div>
+
+    <div class="layout">
+        <div class="sidebar">
+            <a class="nav-item" href="admin_dashboard.html"><span class="nav-icon">&#127968;</span> Dashboard</a>
+            <a class="nav-item" href="manage_assets.html"><span class="nav-icon">&#128203;</span> Manage Assets</a>
+            <a class="nav-item active" href="manage_branches.html"><span class="nav-icon">&#127970;</span> Manage Branches</a>
+            <a class="nav-item" href="manage_users.html"><span class="nav-icon">&#128101;</span> Manage Users</a>
+            <a class="nav-item" href="admin_return_requests.html"><span class="nav-icon">&#8617;</span> Return Requests</a>
+            <a class="nav-item" href="reports.html"><span class="nav-icon">&#128202;</span> Reports</a>
+            <a class="nav-item" href="login.html"><span class="nav-icon">&#8594;</span> Logout</a>
+        </div>
+
+        <div class="main-content">
+            <div class="page-header-row">
+                <h1 class="page-title">Manage Branches</h1>
+                <button class="btn btn-maroon" id="addBranchBtn">+ Add New Branch</button>
+            </div>
+
+            <div class="search-bar">
+                <input type="text" id="searchInput" placeholder="Search by branch name or ID...">
+                <button class="btn btn-maroon" id="searchBtn">Search</button>
+            </div>
+
+            <div class="panel">
+                <div class="table-wrap">
+                <table class="data-table">
+                    <thead>
+                        <tr><th>Branch ID</th><th>Branch Name</th><th>Location</th><th>Total Assets</th><th>Total Users</th><th>Action</th></tr>
+                    </thead>
+                    <tbody id="branchesBody">
+                        <tr><td colspan="6" class="empty-state">Loading...</td></tr>
+                    </tbody>
+                </table>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>

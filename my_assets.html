@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Assets</title>
+  <link rel="stylesheet" href="my_assets.css">
+</head>
+<body>
+ <!-- Sidebar -->
+  <div class="sidebar">
+    <a class="nav-item " href="branch_dashboard.html">
+        <span class="nav-icon">&#127968;</span> Dashboard
+    </a>
+    <a class="nav-item active" href="my_assets.html">
+        <span class="nav-icon">&#128421;</span> My Assets
+    </a>
+    <a class="nav-item" href="branch_return_request.html">
+        <span class="nav-icon">&#8617;</span> Return Request
+    </a>
+    <a class="nav-item" href="branch_request_history.html">
+        <span class="nav-icon">&#128336;</span> Request History
+    </a>
+    <a class="nav-item" href="logout.php">
+        <span class="nav-icon">&#8594;</span> Logout
+    </a>
+</div>
+
+  <!-- Main Content -->
+  <main class="content">
+    <h1>My Assets</h1>
+
+    <!-- Filters -->
+    <div class="filters">
+      <input type="text" placeholder="Search by asset code, name, brand...">
+      <select>
+        <option>All Categories</option>
+        <option>Computer</option>
+        <option>Printer</option>
+        <option>UPS</option>
+        <option>Network Device</option>
+      </select>
+      <select>
+        <option>All Statuses</option>
+        <option>Active</option>
+        <option>Returned</option>
+        <option>Assigned</option>
+        <option>Faulty</option>
+      </select>
+      <button class="btn-search">Search</button>
+    </div>
+
+    <!-- Assets Table -->
+    <table>
+      <thead>
+        <tr>
+          <th>Asset Code</th>
+          <th>Category</th>
+          <th>Brand</th>
+          <th>Model</th>
+          <th>Status</th>
+          <th>cost</th>
+          <th>custodian</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody>
+        
+        
+       
+        
+      </tbody>
+    </table>
+  </main>
+</body>
+</html>
